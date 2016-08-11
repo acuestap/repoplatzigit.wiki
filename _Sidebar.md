@@ -1,1 +1,1 @@
-ir pagina 2
+[link pg 2](https://github.com/acuestap/repoplatzigit/wiki)
